@@ -1,4 +1,4 @@
-# NetSentinel# 🛡️ NetSentinel
+# 🛡️ NetSentinel
 
 [README.md](https://github.com/user-attachments/files/36596771/README.md)
 
